@@ -56,3 +56,5 @@ Ladderize the tree and show it in a vertical position (16.04.20)
 geoscalePhylo(ladderize(timetree4),ages=rangesUsed, units = c("Period", "Epoch"), vers="ICS2013",
               cex.tip=0.7,cex.ts=0.7,cex.age=0.6,x.lim=c(-40,148), direction="upwards", width=1, quat.rm = TRUE)
 ```
+
+<img src="https://user-images.githubusercontent.com/65085733/83355366-bdff5980-a324-11ea-987d-fddba0f8c987.png" width="800">
