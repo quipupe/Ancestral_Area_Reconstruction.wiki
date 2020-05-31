@@ -32,6 +32,13 @@ rangesDisc <- binTimeData(ranges,int.length = 2)
 head(rangesDisc$taxon.times)
 dim(rangesDisc$taxon.times) #75 bins or categories
 ```
+`OPTIONAL` To be more specific with time ranges create discrete categories. Interval: 1 mya
+```
+rangesDisc <- binTimeData(ranges,int.length = 1)
+head(rangesDisc$taxon.times)
+dim(rangesDisc$taxon.times) #148 bins or categories
+```
+
 Rename rownames
 ```
 rownames(rangesDisc$taxon.times)<-c("Acresuchus_pachytemporalis","Acynodon_iberoccitanus","Aktiogavialis_caribesi","Aktiogavialis_puertoricensis","Alligator_mississippiensis","Alligator_prenasalis","Alligator_sinensis","Argochampsa_krebsi","Asiatosuchus_germanicus","Bernissartia_fagesii","Borealosuchus_sternbergii","Boverisuchus_vorax","Brachychampsa_montana","Caiman_crocodilus","Caiman_latirostris","Caiman_wannlangstoni","Caiman_yacare","Centenariosuchus_gilmorei","Crocodylus_acer","Crocodylus_acutus","Crocodylus_affinis","Crocodylus_falconensis","Crocodylus_intermedius","Crocodylus_moreletii","Crocodylus_niloticus","Crocodylus_porosus","Crocodylus_rhombifer","Culebrasuchus_mesoamericanus","Dadagavialis_gunai","Diplocynodon_ratelii","Dollosuchoides_densmorei","Eocaiman_cavernensis","Eogavialis_africanus","Eosuchus_lerichei","Eosuchus_minor","Eothoracosaurus_mississippiensis","Gavialis_bengawanicus","Gavialis_gangeticus","Gavialosuchus_eggenburgensis","Globidentosuchus_brachyrostris","Gnatusuchus_pebasensis","Gryposuchus_colombianus","Gryposuchus_croizati","Gryposuchus_neogaeus","Gryposuchus_pachakamue","Hylaeochampsa_vectiana","Iharkutosuchus_makadii","Ikanogavialis_gameroi","Kentisuchus_spenceri","Kuttanacaiman_iquitosensis","Leidyosuchus_canadensis","Maomingosuchus_petrolica","Maroccosuchus_zennaroi","Crocodylus_cataphractus","Melanosuchus_niger","Mourasuchus_atopus","Navajosuchus_mooki","Osteolaemus_tetraspis","Paleosuchus_palpebrosus","Paleosuchus_trigonatus","Paratomistoma_courti","Piscogavialis_jugaliperforatus","Planocrania_hengdongensis","Purussaurus_neivensis","Sacacosuchus_cordovai","Siquisiquesuchus_venezuelensis","Siwalik_gavialis","Thecachampsa_americana","Thecachampsa_carolinensis","Thoracosaurus_neocesariensis","Tomistoma_coppensi","Tomistoma_dowsoni","Tomistoma_lusitanica","Tomistoma_schlegelii","Voay_robustus")
